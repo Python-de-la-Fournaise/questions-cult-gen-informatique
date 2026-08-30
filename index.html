@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture G - Informatique</title>
+    <link rel="icon" href="img/logo.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="stylesheet" defer src="script.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Lilita+One&family=Titan+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="quiz" id="quiz">
+        <div class="niveau" id="niveau"></div>
+        <div class="progression" id="progression"></div>
+
+        <h1 id="question"></h1>
+
+        <input
+            type="text"
+            id="reponse"
+            placeholder="Votre réponse..."
+            autocomplete="off"
+        >
+
+        <button onclick="questionSuivante()">VALIDER</button>
+    </div>
+
+    <div class="quiz" id="resultat">
+        <h1>Quiz terminé ! 🎉</h1>
+        <p>Votre note est :</p>
+        <div class="note" id="note"></div>
+        <button onclick="location.reload()">RECOMMENCER</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>

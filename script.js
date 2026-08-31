@@ -18,12 +18,12 @@ const questions = [
     {
         niveau: "Facile",
         question: "Quel symbole est utilisé dans une adresse mail ?",
-        reponses: ["@"]
+        reponses: ["@", "arobase"]
     },
     {
         niveau: "Facile",
         question: "Quel système de numération utilise uniquement des 0 et des 1 ?",
-        reponses: ["binaire"]
+        reponses: ["binaire", "système binaire", "systeme binaire"]
     },
 
     // MOYEN
@@ -99,7 +99,7 @@ const questions = [
     {
         niveau: "Hard",
         question: "Quel nom est associé à la machine de chiffrement dont Alan Turing a contribué au décryptage pendant la guerre ?",
-        reponses: ["enigma"]
+        reponses: ["enigma", "énigma"]
     },
     {
         niveau: "Hard",
